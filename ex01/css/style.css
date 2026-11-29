@@ -1,0 +1,43 @@
+
+        body {
+            background-color: white;
+            font-family: Arial;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .khung-tho {
+            width: 680px;
+            padding: 24px;
+            background-color: #FFFDE7;
+            border: 1px solid #9E9E9E;
+            text-align: center;
+        }
+
+        h1 {
+            color: #D40000;
+            background-color: #FFD9E6;
+            font-size: 26px;
+            padding: 6px 0;
+            margin: 0 0 20px;
+        }
+
+        .kho-xanh {
+            color: #0033CC;
+            font-style: italic;
+            line-height: 1.7;
+        }
+
+        .kho-do {
+            color: #D40000;
+            font-style: italic;
+            line-height: 1.7;
+        }
+
+        hr {
+            width: 55%;
+            border: none;
+            border-top: 1px solid #0033CC;
+        }
