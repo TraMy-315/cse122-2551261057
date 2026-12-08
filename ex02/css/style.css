@@ -1,0 +1,107 @@
+/* Khai báo màu dùng chung cho cả trang */
+:root {
+    --gold: #C9A227;
+    --gold-dark: #A8861B;
+    --white: #FFFFFF;
+}
+
+/* 1. Reset cơ bản: width không bị cộng thêm padding và border */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 40px 16px;
+    background-color: #F5EFE0;
+    font-family: "Times New Roman", Times, serif;
+    font-size: 16px;
+    color: var(--white);
+}
+
+/* 2. Khung banner vàng ở giữa trang */
+.banner {
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 28px 36px;
+    background: linear-gradient(160deg, var(--gold), var(--gold-dark));
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.25);
+    display: flow-root; /* clearfix: giữ ảnh float nằm gọn trong khung */
+}
+
+/* 3. Tiêu đề căn giữa */
+.banner h1 {
+    margin: 0 0 18px;
+    text-align: center;
+    font-size: 26px;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+/* 4. Ảnh nổi bên phải, chữ tự chảy bao quanh bên trái */
+.anh-noi {
+    float: right;
+    width: 260px;
+    height: auto; /* giữ đúng tỉ lệ ảnh */
+    margin: 0 0 18px 14px;
+    border: 3px solid rgba(255, 255, 255, 0.85);
+    border-radius: 4px;
+}
+
+/* 5. Đoạn văn trong banner */
+.banner p {
+    margin: 0 0 14px;
+    text-align: justify;
+    line-height: 1.6;
+    font-size: 15px;
+}
+
+/* 6. Responsive: màn hình càng nhỏ thì padding và cỡ chữ càng giảm */
+@media screen and (max-width: 1024px) {
+    .banner {
+        padding: 24px 28px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .banner {
+        padding: 22px;
+    }
+
+    .banner h1 {
+        font-size: 23px;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    .banner {
+        padding: 20px;
+    }
+
+    .banner h1 {
+        font-size: 21px;
+    }
+
+    /* Màn hình hẹp: bỏ float, đưa ảnh lên trên và căn giữa */
+    .anh-noi {
+        float: none;
+        display: block;
+        width: 100%;
+        max-width: 260px;
+        margin: 0 auto 15px;
+    }
+}
+
+/* 7. Dark mode: tự đổi màu khi máy bật chế độ tối */
+@media (prefers-color-scheme: dark) {
+    body {
+        background-color: #1E1B14;
+    }
+
+    .banner {
+        background: linear-gradient(160deg, #6B5514, #4A3B0E);
+    }
+}
