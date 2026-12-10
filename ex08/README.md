@@ -1,13 +1,20 @@
 # Bài tập ex08 – Trang chuyên mục "Ai? Cái gì? Ở đâu? ..."
 
-Trang tổng hợp các bài viết theo nhiều chuyên mục (**Tình yêu và gia đình**, **Sức khỏe**, **Du lịch**, **Ẩm thực**, **Âm nhạc**) có thanh điều hướng neo trang và hỗ trợ giao diện di động.
+## Description
 
-## Cấu trúc thư mục
+Bài tập `ex08` xây dựng trang tổng hợp bài viết theo nhiều chuyên mục (**Tình yêu và gia đình**, **Sức khỏe**, **Du lịch**, **Ẩm thực**, **Âm nhạc**) với thanh điều hướng neo trang và hỗ trợ hiển thị responsive trên thiết bị di động.
+
+Các điểm nổi bật của giao diện:
+- **HTML5 ngữ nghĩa & điều hướng nội bộ**: Sử dụng `<header>`, `<nav>`, `<main>`, `<section>`, liên kết neo giữa thanh chuyên mục và từng mục (`#tinh-yeu`, `#suc-khoe`, `#du-lich`, `#am-thuc`, `#am-nhac`) kèm liên kết **Về đầu trang** (`#dau-trang`).
+- **Bố cục Flexbox & Responsive**: Thanh `<nav>` rộng `220px` bên trái kết hợp `<main>` co giãn bên phải; mỗi bài viết `.bai-viet` căn văn bản và ảnh (`140x100px`, `object-fit: cover`) gọn gàng. Trên màn hình nhỏ (`max-width: 650px`), bố cục tự động chuyển sang dạng cột dọc.
+
+### Cấu trúc thư mục
 
 ```text
 ex08/
 ├── README.md
 ├── index.html
+├── screenshot.png
 ├── css/
 │   └── style.css
 └── images/
@@ -20,22 +27,23 @@ ex08/
     └── traucau.jpg
 ```
 
-## Nội dung & kỹ thuật sử dụng
+## Ảnh chụp minh họa giao diện
 
-- **HTML5**:
-  - Sử dụng các thẻ ngữ nghĩa `<header>`, `<nav>`, `<main>`, `<section>`.
-  - Liên kết điều hướng nội bộ (`#tinh-yeu`, `#suc-khoe`, `#du-lich`, `#am-thuc`, `#am-nhac`) và nút **Về đầu trang** (`#dau-trang`).
-  - Mỗi bài viết (`.bai-viet`) gồm phần mô tả (`.mo-ta`) và ảnh minh họa tương ứng trong thư mục `images/`.
-- **CSS3**:
-  - Bố cục tổng thể dùng **Flexbox** (`.content` chia thanh `<nav>` cố định `220px` bên trái và `<main>` co giãn bên phải; `.bai-viet` căn văn bản và ảnh ngang hàng).
-  - Định dạng ảnh đồng nhất (`width: 140px; height: 100px; object-fit: cover; border-radius: 5px`).
-  - Hỗ trợ **Responsive** với `@media screen and (max-width: 650px)`: chuyển bố cục sang dạng cột dọc, đưa menu `<nav>` lên trên theo hàng ngang và thu gọn kích thước ảnh.
+![Giao diện bài tập ex08](screenshot.png)
 
-## Cách chạy
+## Installation/Usage
 
-Mở trực tiếp `ex08/index.html` bằng trình duyệt hoặc chạy server tĩnh tại thư mục gốc `html`:
+Không cần cài đặt công cụ hoặc gói phụ thuộc. Để sử dụng:
 
-```bash
-python -m http.server 5500
-# Truy cập: http://localhost:5500/ex08/
-```
+1. **Mở trực tiếp**: Mở file `ex08/index.html` bằng trình duyệt web bất kỳ.
+2. **Chạy qua server tĩnh** (từ thư mục gốc `html`):
+   ```bash
+   python -m http.server 5500
+   ```
+   Sau đó truy cập `http://localhost:5500/ex08/` và kiểm tra thêm ở chế độ mobile (`<= 650px`).
+
+## Author/Contact
+
+- **Tác giả (Author)**: Trà My – Sinh viên thực hiện bài tập HTML/CSS
+- **Dự án**: Bộ bài tập thực hành HTML5 & CSS3 (`ex08`)
+- **Liên hệ (Contact)**: Thông qua tài khoản Git / giảng viên hướng dẫn học phần Thiết kế Web
