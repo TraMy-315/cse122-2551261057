@@ -1,0 +1,8 @@
+# File rác cúa macOS
+.DS_Store
+
+# File rác của windows
+Thumbs.db
+
+# Cấu hình riêng của VS Code
+.vscode/
