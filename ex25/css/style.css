@@ -1,0 +1,25 @@
+body {
+    margin: 0;
+    background-color: #f1f3f5;
+}
+
+.card-img-top {
+    height: 180px;
+    object-fit: cover;
+}
+
+.card {
+    overflow: hidden;
+}
+
+.card-body {
+    display: flex;
+    flex-direction: column;
+}
+
+.card-body .btn {
+    margin-top: auto;
+}
+.text-secondary {
+    color: #6c757d !important;
+}
