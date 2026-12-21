@@ -10,7 +10,7 @@ body {
   justify-content: center;
   padding: 24px 12px;
   font-family: 'Times New Roman', Times, serif;
-  background: #f4f6f9 url("../images/Nen.gif") repeat;
+  background: #f4f6f9 url("/ex12/images/nen.gif") repeat;
 }
 
 .khung-bai {
