@@ -1,0 +1,14 @@
+# Editor & OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local previews / drafts
+*.log
+*.tmp
+*.bak
+screenshots/
