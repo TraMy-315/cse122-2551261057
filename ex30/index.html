@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bảng điều khiển quản trị - CSE.TLU Admin</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="dashboard">
+    <aside class="sidebar">
+      <div class="brand">CSE.TLU Admin</div>
+      <nav class="navigation" aria-label="Điều hướng quản trị">
+        <a class="navigation-link active" href="#tong-quan" aria-current="page">Tổng quan</a>
+        <a class="navigation-link" href="#sinh-vien">Sinh viên</a>
+        <a class="navigation-link" href="#bai-tap">Bài tập</a>
+        <a class="navigation-link" href="#bao-cao">Báo cáo</a>
+      </nav>
+    </aside>
+
+    <main class="main-content" id="tong-quan">
+      <header class="page-header">
+        <h1>Bảng điều khiển học phần Web</h1>
+        <button class="add-button" type="button">+ Thêm bài tập</button>
+      </header>
+
+      <section class="statistics" aria-label="Thống kê học phần">
+        <article class="stat-card">
+          <div class="stat-label">Sinh viên</div>
+          <div class="stat-value blue">128</div>
+          <div class="stat-track" aria-label="80%">
+            <div class="stat-fill blue-fill" style="width: 80%;"></div>
+          </div>
+        </article>
+        <article class="stat-card">
+          <div class="stat-label">Đã nộp</div>
+          <div class="stat-value green">96</div>
+          <div class="stat-track" aria-label="75%">
+            <div class="stat-fill green-fill" style="width: 75%;"></div>
+          </div>
+        </article>
+        <article class="stat-card">
+          <div class="stat-label">Chưa nộp</div>
+          <div class="stat-value amber">32</div>
+          <div class="stat-track" aria-label="25%">
+            <div class="stat-fill amber-fill" style="width: 25%;"></div>
+          </div>
+        </article>
+        <article class="stat-card">
+          <div class="stat-label">Điểm TB</div>
+          <div class="stat-value red">7.8</div>
+          <div class="stat-track" aria-label="78%">
+            <div class="stat-fill red-fill" style="width: 78%;"></div>
+          </div>
+        </article>
+      </section>
+
+      <section class="progress-card" aria-labelledby="chapter-progress-heading">
+        <h2 id="chapter-progress-heading">Tiến độ theo chương</h2>
+        <ul class="chapter-list">
+          <li class="chapter-row">
+            <span>Chương 1: HTML5 Cơ bản</span>
+            <span class="badge badge-success">Hoàn thành 100%</span>
+          </li>
+          <li class="chapter-row">
+            <span>Chương 2: JavaScript DOM</span>
+            <span class="badge badge-primary">Đang học 85%</span>
+          </li>
+          <li class="chapter-row">
+            <span>Chương 3: CSS3 Hiện đại</span>
+            <span class="badge badge-info">Đang học 70%</span>
+          </li>
+          <li class="chapter-row">
+            <span>Chương 4: Bootstrap 6</span>
+            <span class="badge badge-warning">Mới mở 50%</span>
+          </li>
+        </ul>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
