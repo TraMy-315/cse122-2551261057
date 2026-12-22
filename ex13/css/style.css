@@ -10,30 +10,44 @@ body {
   justify-content: center;
   align-items: center;
   background-color: #f4f4f4;
-  font-family: 'Times New Roman', Times, serif;
 }
 
 .clock-container {
-  text-align: center;
+  background-color: #eceef1;
+  padding: 20px;
+  border-radius: 14px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
 }
 
 .clock-display {
+  width: 100%;
   background-color: #000000;
-  padding: 24px 32px;
+  padding: 22px 28px;
   border-radius: 12px;
-  display: inline-flex;
+  display: flex;
+  justify-content: center;
   align-items: center;
   gap: 6px;
+  min-height: 110px;
 }
 
 .clock-display img {
-  height: 70px;
+  height: 72px;
   width: auto;
 }
 
 .greeting {
-  margin-top: 20px;
-  font-size: 28px;
-  font-weight: bold;
-  color: #c0392b;
+  width: 100%;
+  background-color: #ffffff;
+  padding: 18px 36px;
+  border-radius: 10px;
+  text-align: center;
+  font-family: "Times New Roman", Times, Georgia, serif;
+  font-size: 52px;
+  font-weight: 600;
+  line-height: 1.15;
+  color: #b91c1c;
 }
