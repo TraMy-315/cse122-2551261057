@@ -1,0 +1,39 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f4f4f4;
+  font-family: Arial, sans-serif;
+}
+
+.clock-container {
+  text-align: center;
+}
+
+.clock-display {
+  background-color: #000000;
+  padding: 24px 32px;
+  border-radius: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.clock-display img {
+  height: 70px;
+  width: auto;
+}
+
+.greeting {
+  margin-top: 20px;
+  font-size: 28px;
+  font-weight: bold;
+  color: #c0392b;
+}
