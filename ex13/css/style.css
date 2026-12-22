@@ -10,7 +10,7 @@ body {
   justify-content: center;
   align-items: center;
   background-color: #f4f4f4;
-  font-family: Arial, sans-serif;
+  font-family: 'Times New Roman', Times, serif;
 }
 
 .clock-container {
