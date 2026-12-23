@@ -1,0 +1,65 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: #0f172a;
+  font-family: system-ui, sans-serif;
+}
+
+.may-tinh {
+  width: 320px;
+  padding: 16px;
+  border-radius: 16px;
+  background: #111827;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+.man-hinh {
+  background: #022c22;
+  color: #4ade80;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  text-align: right;
+  padding: 14px 16px;
+  border-radius: 12px;
+  margin-bottom: 14px;
+}
+
+.phep-tinh {
+  min-height: 20px;
+  font-size: 14px;
+  opacity: 0.85;
+  overflow-x: auto;
+}
+
+.ket-qua {
+  font-size: 34px;
+  font-weight: 700;
+  line-height: 1.2;
+  overflow-x: auto;
+}
+
+.ban-phim {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.nut {
+  height: 52px;
+  border: 0;
+  border-radius: 10px;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.nut:active { transform: scale(0.96); }
+.nut-num { background: #25313f; }
+.nut-op { background: #0d6efd; }
+.nut-clear { background: #dc2626; }
+.nut-eq { background: #16a34a; }
+.nut-zero { grid-column: span 2; }
