@@ -9,6 +9,8 @@ Click vào nội dung công việc để bật/tắt trạng thái done (gạch 
 Nút Xoá để loại bỏ công việc khỏi danh sách.
 
 Bộ đếm cuối trang hiển thị số lượng việc chưa hoàn thành.
+## ảnh minh họa
+![alt text](/ex16/images/screenshot.png)
 
 ## Cách chạy
 Mở trực tiếp ex16/index.html trên trình duyệt, hoặc chạy local server từ thư mục gốc repo:
